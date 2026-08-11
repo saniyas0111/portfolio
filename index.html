@@ -1071,11 +1071,11 @@
                 <span class="logo-text">PORTFOLIO</span>
             </a>
             <nav>
-                <a href="#home" class="nav-link active">Home</a>
-                <a href="#projects" class="nav-link">Projects</a>
-                <a href="#skills" class="nav-link">Skills</a>
-                <a href="#contact" class="nav-link">Contact</a>
-            </nav>
+    <a href="#home" class="nav-link active">Home</a>
+    <a href="#skills" class="nav-link">Skills</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#contact" class="nav-link">Contact</a>
+</nav>
             <button class="resume-btn" onclick="downloadResume()">RESUME</button>
         </div>
     </header>
@@ -1197,15 +1197,25 @@
                         <span class="tech-badge">Scikit-Learn</span>
                         <span class="tech-badge">MySQL</span>
                     </div>
-                    <div class="project-buttons">
-                        <button class="btn-demo" onclick="alert('Live demo link would open here')">Live Demo</button>
-                        <button class="btn-source" onclick="alert('GitHub link would open here')">
-                            <svg style="width:20px; height:12px;" viewBox="0 0 20 12" fill="none">
-                                <path d="M2 6H18M18 6L13 1M18 6L13 11" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                            Source
-                        </button>
-                    </div>
+                    
+<div class="project-buttons">
+    <button class="btn-demo"
+        onclick="window.open('https://shakthiv.pythonanywhere.com/', '_blank')">
+        Live Demo
+    </button>
+
+    <button class="btn-source"
+        onclick="window.open('https://github.com/saniyas0111', '_blank')">
+        <svg style="width:20px; height:12px;" viewBox="0 0 20 12" fill="none">
+            <path d="M2 6H18M18 6L13 1M18 6L13 11"
+                stroke="#000"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"/>
+        </svg>
+        Source Code
+    </button>
+</div>
                 </div>
             </div>
         </section>
@@ -1236,18 +1246,8 @@
                         <p class="cert-issuer">Hp Life</p>
                     </div>
                 </div>
-                <div class="cert-card">
-                    <div class="cert-icon">
-                        <svg viewBox="0 0 20 26" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M2 4H18C18.55 4 19 4.45 19 5V13.5C19 17 16.5 19.5 10 22C3.5 19.5 1 17 1 13.5V5C1 4.45 1.45 4 2 4Z" stroke="#006591" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M7 13L9 15L13 11" stroke="#006591" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                    </div>
-                    <div class="cert-info">
-                        <h4>MS Office Tools</h4>
-                        <p class="cert-issuer">Jnana Sindhu School of Commerce and Computer Education</p>
-                    </div>
-                </div>
+                                    
+                
             </div>
         </section>
 
@@ -1446,11 +1446,11 @@
         /**
          * Download resume (placeholder functionality)
          */
-       
-function downloadResume() {
-    window.open('resume.pdf', '_blank');
-}
-         
+        function downloadResume() {
+            alert('Resume download functionality would be implemented here. You can add your resume file and update this function.');
+            // Example implementation:
+            // window.open('path/to/resume.pdf', '_blank');
+        }
 
         /**
          * Smooth scroll for anchor links
@@ -1472,7 +1472,7 @@ function downloadResume() {
          * Update active navigation based on scroll position
          */
         window.addEventListener('scroll', () => {
-            const sections = ['home', 'projects', 'skills', 'contact'];
+            const sections = ['home', 'skills', 'projects', 'contact'];
             let current = '';
 
             sections.forEach(id => {
